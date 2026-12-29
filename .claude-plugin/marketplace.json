@@ -1,0 +1,16 @@
+{
+  "name": "thienan-thiet-ke-norvis",
+  "owner": {
+    "name": "Phòng Thiết kế (Norvis)"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Thiết kế (Norvis): 2 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-thiet-ke-norvis",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Thiết kế (Norvis): 2 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}

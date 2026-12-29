@@ -1,0 +1,13 @@
+{
+  "name": "thienan-thiet-ke-norvis",
+  "version": "0.1.0",
+  "description": "Skill theo vị trí của Phòng Thiết kế (Norvis): 2 skill nghiệp vụ và 1 skill ghi góp ý.",
+  "author": {
+    "name": "Phòng Thiết kế (Norvis)"
+  },
+  "keywords": [
+    "thienan",
+    "thiet-ke-norvis",
+    "vietnam"
+  ]
+}
