@@ -17,6 +17,7 @@ Từ người dùng và ánh sáng, không từ tên phong cách. Đưa ba hư�
 
 Kiểm lối đi, mở cửa, mở ngăn kéo, tầm nhìn, ổ điện, điều hòa, vệ sinh. Kích thước phòng thiếu thì hỏi; không dời tường chịu lực, trục kỹ thuật khi chưa có kết cấu xem.
 Chưa có mặt bằng, diện tích, số người ở thì xin trước; vẫn phải làm thì ghi giả định ngay trong phần gửi khách. Không che biển thoát nạn, đầu phun, tủ chữa cháy.
+Giả định trong phần gửi khách chỉ nêu loại phòng và số người, không nêu số m² hoặc kích thước khi chưa ai cung cấp.
 
 ## Bảng vật liệu
 
