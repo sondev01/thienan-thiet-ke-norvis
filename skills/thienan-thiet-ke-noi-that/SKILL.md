@@ -16,6 +16,7 @@ Từ người dùng và ánh sáng, không từ tên phong cách. Đưa ba hư�
 ## Mặt bằng
 
 Kiểm lối đi, mở cửa, mở ngăn kéo, tầm nhìn, ổ điện, điều hòa, vệ sinh. Kích thước phòng thiếu thì hỏi; không dời tường chịu lực, trục kỹ thuật khi chưa có kết cấu xem.
+Chưa có mặt bằng, diện tích, số người ở thì xin trước; vẫn phải làm thì ghi giả định ngay trong phần gửi khách. Không che biển thoát nạn, đầu phun, tủ chữa cháy.
 
 ## Bảng vật liệu
 
